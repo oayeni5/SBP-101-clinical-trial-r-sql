@@ -1,0 +1,2 @@
+"comparison","drug_a_assigned","drug_a_in_model","placebo_assigned","placebo_in_model","adjusted_difference_mmhg","lower_95_mmhg","upper_95_mmhg"
+"Study Drug A minus Placebo",60,56,60,58,-6.69,-8.83,-4.55

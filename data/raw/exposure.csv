@@ -1,0 +1,119 @@
+"participant_id","actual_treatment","first_dose_date","first_dose_time","last_dose_date","route","frequency","doses_taken"
+"001","Placebo",2025-02-06,"09:00",2025-04-30,"Oral","Once daily",84
+"002","Study Drug A",2025-01-12,"09:00",2025-04-05,"Oral","Once daily",84
+"003","Placebo",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",83
+"004","Placebo",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",83
+"005","Study Drug A",2025-01-10,"09:00",2025-04-03,"Oral","Once daily",80
+"006","Study Drug A",2025-01-12,"09:00",2025-04-05,"Oral","Once daily",84
+"007","Study Drug A",2025-02-04,"09:00",2025-04-28,"Oral","Once daily",84
+"008","Study Drug A",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",84
+"009","Study Drug A",2025-01-25,"09:00",2025-04-18,"Oral","Once daily",80
+"010","Placebo",2025-01-21,"09:00",2025-04-14,"Oral","Once daily",83
+"011","Study Drug A",2025-01-18,"09:00",2025-04-11,"Oral","Once daily",83
+"012","Study Drug A",2025-01-19,"09:00",2025-04-12,"Oral","Once daily",80
+"013","Placebo",2025-02-09,"09:00",2025-05-03,"Oral","Once daily",80
+"014","Study Drug A",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",83
+"015","Study Drug A",2025-02-03,"09:00",2025-03-30,"Oral","Once daily",53
+"016","Placebo",2025-02-11,"09:00",2025-05-05,"Oral","Once daily",81
+"017","Placebo",2025-01-12,"09:00",2025-04-05,"Oral","Once daily",83
+"018","Study Drug A",2025-01-08,"09:00",2025-04-01,"Oral","Once daily",84
+"019","Placebo",2025-01-29,"09:00",2025-04-22,"Oral","Once daily",80
+"020","Placebo",2025-01-06,"09:00",2025-03-30,"Oral","Once daily",83
+"021","Placebo",2025-02-01,"09:00",2025-04-25,"Oral","Once daily",84
+"022","Placebo",2025-01-30,"09:00",2025-04-23,"Oral","Once daily",80
+"023","Placebo",2025-01-26,"09:00",2025-04-19,"Oral","Once daily",84
+"024","Placebo",2025-02-01,"09:00",2025-04-25,"Oral","Once daily",82
+"025","Study Drug A",2025-01-21,"09:00",2025-04-14,"Oral","Once daily",80
+"026","Study Drug A",2025-01-30,"09:00",2025-04-23,"Oral","Once daily",81
+"028","Placebo",2025-01-14,"09:00",2025-04-07,"Oral","Once daily",80
+"029","Study Drug A",2025-01-30,"09:00",2025-04-23,"Oral","Once daily",84
+"030","Placebo",2025-02-10,"09:00",2025-05-04,"Oral","Once daily",80
+"031","Placebo",2025-01-15,"09:00",2025-04-08,"Oral","Once daily",82
+"032","Placebo",2025-02-10,"09:00",2025-05-04,"Oral","Once daily",84
+"033","Study Drug A",2025-02-11,"09:00",2025-04-07,"Oral","Once daily",54
+"034","Placebo",2025-01-10,"09:00",2025-04-03,"Oral","Once daily",83
+"035","Placebo",2025-02-13,"09:00",2025-05-07,"Oral","Once daily",80
+"036","Study Drug A",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",81
+"037","Study Drug A",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",80
+"038","Study Drug A",2025-01-10,"09:00",2025-04-03,"Oral","Once daily",81
+"039","Study Drug A",2025-02-02,"09:00",2025-04-26,"Oral","Once daily",81
+"040","Placebo",2025-01-18,"09:00",2025-04-11,"Oral","Once daily",82
+"041","Study Drug A",2025-01-12,"09:00",2025-04-05,"Oral","Once daily",80
+"042","Placebo",2025-02-08,"09:00",2025-05-02,"Oral","Once daily",81
+"043","Study Drug A",2025-02-11,"09:00",2025-05-05,"Oral","Once daily",81
+"044","Placebo",2025-02-03,"09:00",2025-04-27,"Oral","Once daily",84
+"045","Placebo",2025-02-06,"09:00",2025-04-30,"Oral","Once daily",82
+"046","Placebo",2025-01-21,"09:00",2025-04-14,"Oral","Once daily",83
+"047","Placebo",2025-02-03,"09:00",2025-04-27,"Oral","Once daily",83
+"048","Study Drug A",2025-01-11,"09:00",2025-04-04,"Oral","Once daily",80
+"049","Study Drug A",2025-01-14,"09:00",2025-04-07,"Oral","Once daily",84
+"050","Study Drug A",2025-01-27,"09:00",2025-04-20,"Oral","Once daily",83
+"051","Study Drug A",2025-02-09,"09:00",2025-05-03,"Oral","Once daily",83
+"052","Study Drug A",2025-01-06,"09:00",2025-03-30,"Oral","Once daily",81
+"053","Study Drug A",2025-02-12,"09:00",2025-05-06,"Oral","Once daily",84
+"054","Study Drug A",2025-01-14,"09:00",2025-04-07,"Oral","Once daily",81
+"055","Placebo",2025-02-02,"09:00",2025-04-26,"Oral","Once daily",83
+"056","Placebo",2025-02-10,"09:00",2025-05-04,"Oral","Once daily",80
+"057","Placebo",2025-02-01,"09:00",2025-04-25,"Oral","Once daily",84
+"058","Placebo",2025-01-20,"09:00",2025-04-13,"Oral","Once daily",80
+"059","Study Drug A",2025-02-14,"09:00",2025-05-08,"Oral","Once daily",84
+"060","Study Drug A",2025-01-20,"09:00",2025-04-13,"Oral","Once daily",83
+"061","Study Drug A",2025-01-27,"09:00",2025-04-20,"Oral","Once daily",80
+"062","Study Drug A",2025-01-18,"09:00",2025-04-11,"Oral","Once daily",81
+"063","Placebo",2025-02-09,"09:00",2025-05-03,"Oral","Once daily",81
+"064","Placebo",2025-01-10,"09:00",2025-01-09,"Oral","Once daily",54
+"065","Placebo",2025-02-10,"09:00",2025-05-04,"Oral","Once daily",82
+"066","Placebo",2025-01-27,"09:00",2025-04-20,"Oral","Once daily",82
+"067","Placebo",2025-02-14,"09:00",2025-05-08,"Oral","Once daily",80
+"068","Placebo",2025-01-08,"09:00",2025-04-01,"Oral","Once daily",80
+"069","Placebo",2025-01-25,"09:00",2025-04-18,"Oral","Once daily",81
+"070","Placebo",2025-01-16,"09:00",2025-04-09,"Oral","Once daily",83
+"071","Study Drug A",2025-02-15,"09:00",2025-05-09,"Oral","Once daily",83
+"072","Study Drug A",2025-01-28,"09:00",2025-04-21,"Oral","Once daily",83
+"073","Study Drug A",2025-02-13,"09:00",2025-05-07,"Oral","Once daily",84
+"074","Study Drug A",2025-02-09,"09:00",2025-05-03,"Oral","Once daily",80
+"075","Study Drug A",2025-02-02,"09:00",2025-04-26,"Oral","Once daily",82
+"076","Placebo",2025-02-11,"09:00",2025-05-05,"Oral","Once daily",84
+"077","Study Drug A",2025-02-16,"09:00",2025-05-10,"Oral","Once daily",81
+"078","Placebo",2025-01-18,"09:00",2025-04-11,"Oral","Once daily",84
+"079","Placebo",2025-02-15,"09:00",2025-05-09,"Oral","Once daily",83
+"080","Study Drug A",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",83
+"081","Study Drug A",2025-01-09,"09:00",2025-04-02,"Oral","Once daily",81
+"082","Study Drug A",2025-01-12,"09:00",2025-04-05,"Oral","Once daily",83
+"083","Placebo",2025-02-12,"09:00",2025-05-06,"Oral","Once daily",80
+"084","Placebo",2025-01-27,"09:00",2025-04-20,"Oral","Once daily",81
+"085","Study Drug A",2025-02-07,"09:00",2025-05-01,"Oral","Once daily",81
+"086","Study Drug A",2025-02-15,"09:00",2025-05-09,"Oral","Once daily",80
+"087","Placebo",2025-01-24,"09:00",2025-04-17,"Oral","Once daily",82
+"088","Study Drug A",2025-01-29,"09:00",2025-04-22,"Oral","Once daily",84
+"089","Study Drug A",2025-01-14,"09:00",2025-03-10,"Oral","Once daily",52
+"090","Study Drug A",2025-01-10,"09:00",2025-04-03,"Oral","Once daily",80
+"092","Placebo",2025-01-29,"09:00",2025-04-22,"Oral","Once daily",83
+"093","Placebo",2025-02-11,"09:00",2025-05-05,"Oral","Once daily",80
+"094","Study Drug A",2025-02-12,"09:00",2025-05-06,"Oral","Once daily",83
+"095","Placebo",2025-01-22,"09:00",2025-04-15,"Oral","Once daily",80
+"096","Study Drug A",2025-02-12,"09:00",2025-05-06,"Oral","Once daily",81
+"097","Placebo",2025-02-02,"09:00",2025-04-26,"Oral","Once daily",84
+"098","Placebo",2025-01-21,"09:00",2025-04-14,"Oral","Once daily",83
+"099","Placebo",2025-01-19,"09:00",2025-04-12,"Oral","Once daily",83
+"100","Placebo",2025-02-02,"09:00",2025-04-26,"Oral","Once daily",80
+"101","Placebo",2025-02-08,"09:00",2025-05-02,"Oral","Once daily",81
+"102","Study Drug A",2025-01-11,"09:00",2025-04-04,"Oral","Once daily",82
+"103","Study Drug A",2025-01-29,"09:00",2025-04-22,"Oral","Once daily",80
+"104","Placebo",2025-02-07,"09:00",2025-05-01,"Oral","Once daily",81
+"105","Study Drug A",2025-02-07,"09:00",2025-05-01,"Oral","Once daily",83
+"106","Placebo",2025-01-06,"09:00",2025-03-30,"Oral","Once daily",82
+"107","Study Drug A",2025-01-10,"09:00",2025-04-03,"Oral","Once daily",83
+"108","Placebo",2025-01-25,"09:00",2025-04-18,"Oral","Once daily",83
+"109","Study Drug A",2025-01-20,"09:00",2025-04-13,"Oral","Once daily",84
+"110","Study Drug A",2025-01-22,"09:00",2025-03-18,"Oral","Once daily",56
+"111","Placebo",2025-01-28,"09:00",2025-04-21,"Oral","Once daily",82
+"112","Placebo",2025-02-12,"09:00",2025-05-06,"Oral","Once daily",82
+"113","Placebo",2025-01-06,"09:00",2025-03-30,"Oral","Once daily",80
+"114","Placebo",2025-01-20,"09:00",2025-04-13,"Oral","Once daily",83
+"115","Study Drug A",2025-02-07,"09:00",2025-05-01,"Oral","Once daily",83
+"116","Placebo",2025-02-15,"09:00",2025-05-09,"Oral","Once daily",82
+"117","Study Drug A",2025-02-08,"09:00",2025-05-02,"Oral","Once daily",83
+"118","Placebo",2025-01-07,"09:00",2025-03-31,"Oral","Once daily",81
+"119","Study Drug A",2025-02-05,"09:00",2025-04-29,"Oral","Once daily",84
+"120","Study Drug A",2025-01-30,"09:00",2025-04-23,"Oral","Once daily",84
