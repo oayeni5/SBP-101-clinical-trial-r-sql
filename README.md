@@ -10,21 +10,47 @@ independently rebuild and check the Week 12 endpoint.
 
 ## Results
 
-| Assigned treatment | Randomized | Included in the Week 12 model |
-|---|---:|---:|
-| Study Drug A | 60 | 56 |
-| Placebo | 60 | 58 |
+### Week 12 treatment effect
 
-The baseline-adjusted difference in Week 12 systolic blood pressure
-change was **−6.69 mmHg** for Study Drug A minus Placebo
-(95% confidence interval **−8.83 to −4.55 mmHg**).
-The model used 114 participants with usable baseline and Week 12 averages.
+Study Drug A had a **6.69 mmHg greater reduction** in systolic blood pressure
+than placebo at Week 12 after adjusting for baseline. The estimated difference
+(Study Drug A minus placebo) was **−6.69 mmHg** with a **95% confidence
+interval of −8.83 to −4.55 mmHg**.
 
-[Primary results](outputs/week12_primary_results.csv) ·
-[Safety summary](outputs/safety_summary.csv) ·
+![Adjusted Week 12 treatment difference and 95% confidence interval](outputs/week12_treatment_effect.png)
+
+[Primary results CSV](outputs/week12_primary_results.csv)
+
+### Participants in the Week 12 analysis
+
+| Assigned treatment | Randomized | Included in the model | Missing a usable Week 12 result |
+|---|---:|---:|---:|
+| Study Drug A | 60 | 56 | 4 |
+| Placebo | 60 | 58 | 2 |
+| **Total** | **120** | **114** | **6** |
+
+The model used participants with usable baseline and Week 12 averages. Five
+participants had no Week 12 blood pressure records. One had a missing systolic
+reading. The Week 12 average required two usable systolic readings.
+
 [Missing Week 12 listing](outputs/missing_week12_listing.csv)
 
+### Blood pressure over time
+
+This figure shows the observed mean systolic blood pressure at each visit
+by assigned treatment.
+
 ![Observed mean systolic blood pressure by assigned treatment and visit](outputs/mean_systolic_bp_by_visit.png)
+
+### Safety summary
+
+The safety analysis grouped participants by the treatment they received.
+The chart shows the percentage in each group with at least one recorded
+adverse event.
+
+![Participants with at least one recorded adverse event by treatment received](outputs/safety_adverse_events.png)
+
+[Safety summary CSV](outputs/safety_summary.csv)
 
 ## How I checked the data and results
 

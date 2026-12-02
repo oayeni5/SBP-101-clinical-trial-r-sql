@@ -12,7 +12,9 @@ scripts <- c(
   "17_analyze_week12.R",
   "18_summarize_safety.R",
   "19_plot_blood_pressure.R",
-  "20_list_missing_week12.R"
+  "20_list_missing_week12.R",
+  "plot_week12_effect.R",
+  "plot_safety_summary.R"
 )
 
 for (script in scripts) {
@@ -43,6 +45,8 @@ required_files <- c(
   "outputs/safety_summary.csv",
   "outputs/missing_week12_listing.csv",
   "outputs/mean_systolic_bp_by_visit.png",
+  "outputs/week12_treatment_effect.png",
+  "outputs/safety_adverse_events.png",
   "outputs/session_info.txt"
 )
 
